@@ -20,4 +20,4 @@ SQL · SQLite · Python · Apache Spark · PySpark · Delta Lake · Jupyter · J
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ch-chloe-kim/)
+[Portfolio (Notion)](https://muddy-cover-795.notion.site/4392dfc2916e8109be5ef63545247a30) · [LinkedIn](https://www.linkedin.com/in/ch-chloe-kim/)
