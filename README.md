@@ -17,3 +17,7 @@ Computer Science student (3rd year) at Hanshin University, Korea, working toward
 ## Tech
 
 SQL · SQLite · Python · Apache Spark · PySpark · Delta Lake · Jupyter · JavaScript · HTML/CSS · Git · GitHub Pages · Excel
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ch-chloe-kim/)
